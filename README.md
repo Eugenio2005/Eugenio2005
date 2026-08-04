@@ -2,9 +2,8 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d1117,40:1f6feb,100:58a6ff&text=Eugenio%20Lorente%20Cristóbal&fontSize=45&fontColor=ffffff&animation=fadeIn" alt="banner"/>
 
-
-<p>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3500&pause=900&color=58A6FF&center=true&vCenter=true&width=800&lines=👋+Hola,+soy+Eugenio;💻+Desarrollador+en+formación;🚀+Siempre+aprendiendo"/>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&duration=3200&color=58A6FF&center=true&vCenter=true&repeat=true&width=900&lines=Software+Developer;Backend+%7C+Full+Stack;Java+%7C+Spring+%7C+Python+%7C+JavaScript;DAM+%26+DAW;Always+Learning+New+Technologies" />
 
 <img src="https://komarev.com/ghpvc/?username=Eugenio2005&style=for-the-badge&color=58a6ff" alt="visitors"/>
 <img src="https://img.shields.io/github/followers/Eugenio2005?style=for-the-badge&color=58a6ff" alt="followers"/>
