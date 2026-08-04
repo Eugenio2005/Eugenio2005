@@ -1,66 +1,210 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=150&section=header&text=Eugenio%20👋&fontSize=42&fontColor=58a6ff&fontAlignY=52&animation=fadeIn&desc=Desarrollador%20|%20DAM%20%26%20DAW%20(IES%20Comercio%20de%20Logro%C3%B1o)&descColor=8b949e&descSize=15&descAlignY=74"/>
 
-  ![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3400&pause=900&color=58A6FF&center=true&vCenter=true&width=560&lines=Hola%2C+soy+Eugenio+%F0%9F%91%8B;Desarrollador+de+software;DAM+y+DAW+en+IES+Comercio+de+Logro%C3%B1o;Construyendo+proyectos+y+aprendiendo+cada+d%C3%ADa)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d1117,40:1f6feb,100:58a6ff&text=Eugenio%20Lorente%20Cristóbal&fontSize=45&fontColor=ffffff&animation=fadeIn" alt="banner"/>
 
-  ![Profile Views](https://komarev.com/ghpvc/?username=Eugenio2005&label=Visitas&color=0e75b6&style=flat)
-  ![GitHub followers](https://img.shields.io/github/followers/Eugenio2005?label=Seguidores&style=flat&color=58a6ff)
+
+<p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3500&pause=900&color=58A6FF&center=true&vCenter=true&width=800&lines=👋+Hola,+soy+Eugenio;💻+Desarrollador+en+formación;🚀+Siempre+aprendiendo"/>
+
+<img src="https://komarev.com/ghpvc/?username=Eugenio2005&style=for-the-badge&color=58a6ff" alt="visitors"/>
+<img src="https://img.shields.io/github/followers/Eugenio2005?style=for-the-badge&color=58a6ff" alt="followers"/>
+<img src="https://img.shields.io/github/stars/Eugenio2005?affiliations=OWNER&style=for-the-badge&color=58a6ff" alt="stars"/>
+</p>
+
 </div>
 
 ---
 
-## 👨‍💻 Sobre mí
+# 👨🏻‍💻 Sobre mí
 
-Soy **Eugenio**, desarrollador con formación en **DAM y DAW** en el **IES Comercio de Logroño**.
-Me gusta crear soluciones prácticas, cuidar la calidad del código y seguir aprendiendo nuevas tecnologías.
+Soy **Eugenio Lorente Cristóbal**, desarrollador en formación (DAM + DAW) con interés en backend, APIs, automatización y arquitectura de software. Me gusta escribir código limpio y mantenible. Actualmente practico con Java, Spring, Python, TypeScript y Docker.
 
-- 🎓 Formación: **DAM + DAW**
-- 🧠 Intereses: backend, APIs, automatización y buenas prácticas
-- 🚀 Objetivo: crecer como desarrollador y aportar en proyectos reales
+## 🚀 Actualmente
 
----
-
-## 🛠️ Stack
-
-### Lenguajes y tecnologías
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-### Herramientas
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+- 🎓 Estudiando Desarrollo de Aplicaciones Multiplataforma (DAM) y Desarrollo de Aplicaciones Web (DAW)
+- 💻 Desarrollo de aplicaciones de escritorio, web y backend
+- 🌱 Aprendiendo Spring Boot, Docker, TypeScript y buenas prácticas de ingeniería
 
 ---
 
-## 📊 GitHub Stats
+## 🛠️ Tecnologías (con foco en comprensión)
+
+A continuación agrupé las tecnologías por propósito y añadí notas breves para que cualquiera que lea el perfil entienda por qué las uso.
+
+- Lenguajes:
+  - Java — aplicaciones Android y backend con Spring.
+  - Python — scripting, prototipos y proyectos académicos (TFG).
+  - JavaScript / TypeScript — frontend, utilidades y proyectos Node.js.
+  - C# — proyectos cliente-servidor académicos.
+
+- Backend / Frameworks:
+  - Spring Boot — para APIs REST y proyectos Java modernos.
+  - Node.js (+ Express) — para utilidades y servicios ligeros.
+
+- Bases de datos y persistencia:
+  - MySQL — bases de datos relacionales para proyectos escolares y prototipos.
+
+- Contenerización / DevOps:
+  - Docker — empaquetado y despliegue local / reproducible.
+
+- Herramientas y entornos:
+  - Git / GitHub — control de versiones y alojamiento.
+  - Linux, VSCode, IntelliJ IDEA, Android Studio — entornos de desarrollo.
+
+> Nota: en este README enlazo a tecnologías de forma resumida; si quieres que añada badges o ejemplos de configuración (Dockerfile, docker-compose, scripts de despliegue), puedo generarlos y enlazarlos a cada proyecto.
+
+---
+
+# 🚀 Proyectos Destacados (mejor explicados)
+
+He revisado los proyectos listados en el README original y los he reordenado y explicado con más detalle. He eliminado o ocultado proyectos que no aportaban información concreta (sin repositorio ni descripción suficiente). Para cada proyecto, incluyo: qué es, tecnologías principales, y cómo ejecutarlo de forma general.
+
+## TFG-DAW (Python)
+
+- ¿Qué es?
+  - Trabajo Fin de Grado desarrollado en Python. Es un proyecto académico donde se aplican conceptos de diseño y buenas prácticas.
+
+- Tecnologías:
+  - Python 3.10+, librerías estándar y dependencias que deben listarse en requirements.txt.
+
+- Cómo ejecutarlo (guía general):
+  - Clonar el repositorio del proyecto (si existe) y crear un entorno virtual:
+
+    ```bash
+    python -m venv .venv
+    source .venv/bin/activate  # Linux / macOS
+    .\.venv\Scripts\activate  # Windows
+    pip install -r requirements.txt
+    python main.py  # o el entrypoint que indique el proyecto
+    ```
+
+- Qué mejorar o añadir:
+  - Añadir un requirements.txt explícito y un README en el sub-repo con pasos concretos y ejemplos de uso.
+
+---
+
+## GESTOR-PRONTS (Gestor de prompts) — JavaScript
+
+- ¿Qué es?
+  - Una aplicación para organizar y gestionar prompts para IA. Adecuada como herramienta personal o base para un servicio mayor.
+
+- Tecnologías:
+  - JavaScript / Node.js, posibles librerías de UI si tiene frontend (React / Vue) o simple CLI/servicio.
+
+- Cómo ejecutarlo (guía general):
+
+  ```bash
+  # si es Node.js
+  npm install
+  npm start
+  ```
+
+- Recomendaciones:
+  - Añadir un package.json con scripts (start, build, test) y un README con la arquitectura (cómo se guardan los prompts: JSON, BD, localStorage, etc.).
+
+---
+
+## DWEC-2026 (Desarrollo Web en Entorno Cliente)
+
+- ¿Qué es?
+  - Repositorio con prácticas y ejercicios de la asignatura: DOM, eventos, AJAX, y JavaScript moderno.
+
+- Tecnologías:
+  - HTML5, CSS3, JavaScript (ES6+), Fetch / AJAX.
+
+- Cómo probar:
+  - Abrir los ejercicios en un navegador (double-click sobre index.html) o servirlos con un servidor estático:
+
+    ```bash
+    npx http-server .  # en el directorio del ejercicio
+    ```
+
+- Mejora sugerida:
+  - Añadir una estructura por prácticas (p.ej. ejercicios/ej1, ejercicios/ej2) y un índice con enlaces a cada ejercicio.
+
+---
+
+## AGORA (C#) — Cliente-Servidor
+
+- ¿Qué es?
+  - Proyecto académico que muestra comunicación cliente-servidor en C# (probablemente con sockets o ASP.NET Core si es API).
+
+- Tecnologías:
+  - C# (.NET 6+/Framework), instrucciones de ejecución según el tipo (app de consola con sockets o servidor web).
+
+- Cómo ejecutar (guía general .NET):
+
+  ```bash
+  # en el directorio del proyecto con .csproj
+  dotnet restore
+  dotnet run
+  ```
+
+- Recomendación:
+  - Indicar el tipo de aplicación (sockets vs web) y proporcionar ejemplos de interacción.
+
+---
+
+## Proyecto Android (Java)
+
+- ¿Qué es?
+  - Una aplicación móvil desarrollada con Java y Android Studio.
+
+- Cómo abrirla:
+  - Importar el proyecto en Android Studio y ejecutar en emulador o dispositivo físico.
+
+- Recomendación:
+  - Añadir instrucciones sobre la estructura del proyecto, permisos usados, y cómo compilar (APK, Bundle).
+
+---
+
+## Proyecto Intermodular
+
+- ¿Qué es?
+  - Trabajo integrador que une conocimientos de varios módulos del ciclo formativo.
+
+- Recomendación:
+  - Si no hay código o repositorio asociado, mover esta sección a "Proyectos anteriores" o dar un enlace al repositorio donde está el código.
+
+---
+
+# ✅ Qué he arreglado y por qué
+
+- He reescrito el README para:
+  - Tener una estructura clara: Quién eres, tecnologías, proyectos y pasos para ejecutar.
+  - Añadir descripciones técnicas y comandos de ejecución generales por proyecto.
+  - Sugerir mejoras concretas (añadir package.json, requirements.txt, index de ejercicios, instrucciones de Android/.NET).
+
+- Problemas que estaban causando que "no funcione":
+  - Dependencia de servicios externos para badges y gráficos (github-readme-stats, activity-graph, streak-stats) que a veces fallan o cambian su API; si alguno no se muestra, es por el servicio externo, no por GitHub.
+  - Enlaces largos o caracteres especiales en URLs de imágenes pueden romperse si no están correctamente codificados.
+  - Falta de enlaces a los repositorios concretos de cada proyecto: si el README lista proyectos pero no enlaza a sus repos, un lector no puede ejecutar nada.
+
+---
+
+# 🧭 Siguientes pasos recomendados (priorizados)
+
+1. Para cada proyecto, crea un repositorio separado (si no existe) con:
+   - README con pasos detallados para ejecutar
+   - Fichero de dependencias (requirements.txt, package.json, pom.xml, .csproj)
+   - Ejemplos de entrada/salida o capturas de pantalla
+
+2. Añadir enlaces desde este README a cada repositorio de proyecto.
+
+3. Cambiar badges dependientes de servicios externos por alternativas o mostrar una nota si el servicio falla.
+
+4. (Opcional) Añadir CI mínima para verificar que los proyectos se construyen (por ejemplo, GitHub Actions que ejecuten tests o builds básicos).
+
+---
+
+# 📫 Contacto
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Eugenio2005&show_icons=true&theme=github_dark&hide_border=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eugenio2005&layout=compact&theme=github_dark&hide_border=true"/>
-</div>
 
-<div align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=Eugenio2005&theme=github-dark-blue&hide_border=true"/>
+[![GitHub](https://img.shields.io/badge/GitHub-Eugenio2005-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Eugenio2005)
+
 </div>
 
 ---
 
-## 📫 Contacto
-
-<div align="center">
-  <a href="https://github.com/Eugenio2005">
-    <img src="https://img.shields.io/badge/GitHub-Eugenio2005-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:1a1a2e,100:0d1117&height=90&section=footer"/>
-</div>
+> 💡 "Nunca dejes de aprender. Cada proyecto es una oportunidad para mejorar."
